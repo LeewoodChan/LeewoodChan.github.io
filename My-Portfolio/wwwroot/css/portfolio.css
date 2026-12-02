@@ -1,0 +1,160 @@
+﻿/* ---------- Colors: change these to restyle the whole site ---------- */
+:root {
+    --bg: #ffffff;
+    --text: #1c2230;
+    --muted: #5a6272;
+    --line: #e2e5ea;
+    --accent: #1f5fd1;
+    color-scheme: light dark;
+}
+
+/* Automatic dark mode, follows the visitor's device setting */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: #14171f;
+        --text: #e8eaf0;
+        --muted: #9aa2b2;
+        --line: #2a2f3b;
+        --accent: #7aa7ff;
+    }
+}
+
+/* ---------- Base ---------- */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    -webkit-text-size-adjust: 100%;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 1.0625rem; /* about 17px */
+    line-height: 1.65;
+}
+
+/* Keeps text in a narrow column so it is easy to read */
+main {
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: 4rem 1.5rem 2rem;
+}
+
+/* ---------- Headings ---------- */
+h1, h2, h3 {
+    font-family: Charter, "Iowan Old Style", Georgia, serif;
+    line-height: 1.25;
+    margin: 0;
+}
+
+h1 {
+    font-size: 2.5rem;
+    letter-spacing: -0.01em;
+}
+
+h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--line);
+}
+
+h3 {
+    font-size: 1.125rem;
+    margin-bottom: 0.25rem;
+}
+
+/* ---------- Text ---------- */
+p {
+    margin: 0 0 1rem;
+}
+
+section {
+    margin-top: 3rem;
+}
+
+.title {
+    font-size: 1.25rem;
+    color: var(--muted);
+    margin: 0.25rem 0 1rem;
+}
+
+.meta {
+    color: var(--muted);
+    font-size: 0.9375rem;
+    margin-bottom: 0.5rem;
+}
+
+/* ---------- Links ---------- */
+a {
+    color: var(--accent);
+    text-underline-offset: 0.2em;
+}
+
+    a:hover {
+        text-decoration-thickness: 2px;
+    }
+
+    a:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 3px;
+        border-radius: 2px;
+    }
+
+.links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.25rem;
+}
+
+/* ---------- Lists ---------- */
+ul {
+    margin: 0.5rem 0 0;
+    padding-left: 1.25rem;
+}
+
+li {
+    margin-bottom: 0.35rem;
+}
+
+dl {
+    margin: 0;
+}
+
+dt {
+    font-weight: 600;
+    margin-top: 0.75rem;
+}
+
+dd {
+    margin: 0;
+    color: var(--muted);
+}
+
+article {
+    margin-bottom: 1.75rem;
+}
+
+/* ---------- Footer ---------- */
+footer {
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: 1rem 1.5rem 3rem;
+    color: var(--muted);
+    font-size: 0.9375rem;
+}
+
+/* ---------- Print: makes Ctrl+P a clean one-page resume ---------- */
+@media print {
+    main {
+        padding-top: 0;
+    }
+
+    a {
+        color: inherit;
+    }
+}

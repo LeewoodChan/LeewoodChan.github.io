@@ -1,0 +1,91 @@
+﻿@page "/"
+
+<PageTitle>[Your Name] – [Your Job Title]</PageTitle>
+
+@* 1. HEADER: your name, title, and links *@
+<header>
+    <h1>[Your Name]</h1>
+    <p class="title">[Your Job Title, e.g. Software Developer]</p>
+    <p class="links">
+        <a href="mailto:you@example.com">Email</a>
+        <a href="https://github.com/your-username">GitHub</a>
+        <a href="https://linkedin.com/in/your-username">LinkedIn</a>
+        <a href="resume.pdf">Resume (PDF)</a>
+    </p>
+</header>
+
+@* 2. ABOUT: 2-4 sentences. Who you are, what you do, what you want next. *@
+<section>
+    <h2>About</h2>
+    <p>[I'm a developer with X years of experience building web applications with C# and ASP.NET MVC. I enjoy turning messy requirements into simple, reliable software. I'm looking for a [role type] where I can [what you want to do].]</p>
+</section>
+
+@* 3. SKILLS: add or remove lines freely. *@
+<section>
+    <h2>Skills</h2>
+    <dl>
+        <dt>Languages</dt>
+        <dd>C#, JavaScript, SQL, [others]</dd>
+        <dt>Frameworks</dt>
+        <dd>ASP.NET Core MVC, Blazor, Entity Framework, [others]</dd>
+        <dt>Cloud and tools</dt>
+        <dd>Azure (Static Web Apps, [others]), Git, GitHub Actions, [others]</dd>
+    </dl>
+</section>
+
+@* 4. PROJECTS: copy one <article> block for each project (2-4 is plenty). *@
+<section>
+    <h2>Projects</h2>
+
+    <article>
+        <h3><a href="https://github.com/your-username/project-one">[Project One Name]</a></h3>
+        <p>[One or two sentences: what it does and the problem it solves.]</p>
+        <p class="meta">[C#, ASP.NET MVC, SQL Server, Azure]</p>
+    </article>
+
+    <article>
+        <h3><a href="https://github.com/your-username/project-two">[Project Two Name]</a></h3>
+        <p>[One or two sentences: what it does and what you learned or achieved.]</p>
+        <p class="meta">[Technologies used]</p>
+    </article>
+
+    <article>
+        <h3><a href="https://github.com/your-username/my-portfolio">This website</a></h3>
+        <p>A Blazor WebAssembly app hosted on Azure Static Web Apps (free tier) and deployed automatically from GitHub with GitHub Actions.</p>
+        <p class="meta">C#, Blazor WebAssembly, Azure Static Web Apps, GitHub Actions</p>
+    </article>
+</section>
+
+@* 5. EXPERIENCE: newest first. Copy one <article> block per job. *@
+<section>
+    <h2>Experience</h2>
+
+    <article>
+        <h3>[Job Title], [Company]</h3>
+        <p class="meta">[Mon YYYY] – [Present]</p>
+        <ul>
+            <li>[What you did, with a result: "Reduced report time from 10 minutes to 1 minute."]</li>
+            <li>[Another achievement or responsibility.]</li>
+        </ul>
+    </article>
+
+    <article>
+        <h3>[Previous Job Title], [Company]</h3>
+        <p class="meta">[Mon YYYY] – [Mon YYYY]</p>
+        <ul>
+            <li>[Achievement or responsibility.]</li>
+        </ul>
+    </article>
+</section>
+
+@* 6. EDUCATION *@
+<section>
+    <h2>Education</h2>
+    <p>[Degree or certificate], [School], [Year]</p>
+</section>
+
+@* 7. CONTACT *@
+<section>
+    <h2>Contact</h2>
+    <p>The best way to reach me is <a href="mailto:you@example.com">you@example.com</a>.</p>
+</section>
