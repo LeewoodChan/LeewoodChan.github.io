@@ -1,15 +1,15 @@
 ﻿@page "/"
 
-<PageTitle>[Your Name] – [Your Job Title]</PageTitle>
+<PageTitle>Leewood Chan – Process & Software Engineer</PageTitle>
 
 @* 1. HEADER: your name, title, and links *@
 <header>
-    <h1>[Your Name]</h1>
-    <p class="title">[Your Job Title, e.g. Software Developer]</p>
+    <h1>Leewood Chan</h1>
+    <p class="title">Process & Software Engineer</p>
     <p class="links">
-        <a href="mailto:you@example.com">Email</a>
-        <a href="https://github.com/your-username">GitHub</a>
-        <a href="https://linkedin.com/in/your-username">LinkedIn</a>
+        <a href="mailto:LeewoodChan@Gmail.com">Email</a>
+        <a href="https://github.com/LeewoodChan">GitHub</a>
+        <a href="https://linkedin.com/in/leewood-chan">LinkedIn</a>
         <a href="resume.pdf">Resume (PDF)</a>
     </p>
 </header>
@@ -17,7 +17,7 @@
 @* 2. ABOUT: 2-4 sentences. Who you are, what you do, what you want next. *@
 <section>
     <h2>About</h2>
-    <p>[I'm a developer with X years of experience building web applications with C# and ASP.NET MVC. I enjoy turning messy requirements into simple, reliable software. I'm looking for a [role type] where I can [what you want to do].]</p>
+    <p>Software Engineer with strong focus on C#, .NET, and process automation. Experienced in building tools that streamline diagnostic testing, automate BIOS and firmware updates, and manage SKU data for HP laptops. Skilled in Entity Framework, ASP.NET MVC, batch scripting, and file parsing. Adept at debugging diagnostic processes, modifying scripts, and integrating information across SharePoint, FTP, and internal databases to support production teams</p>
 </section>
 
 @* 3. SKILLS: add or remove lines freely. *@
@@ -36,24 +36,37 @@
 @* 4. PROJECTS: copy one <article> block for each project (2-4 is plenty). *@
 <section>
     <h2>Projects</h2>
+    <div class="content cards">
+        <article>
+            <h3><a href="https://github.com/your-username/project-one">[Project One Name]</a></h3>
+            <p>[One or two sentences: what it does and the problem it solves.]</p>
+            <p class="meta">[C#, ASP.NET MVC, SQL Server, Azure]</p>
+        </article>
 
-    <article>
-        <h3><a href="https://github.com/your-username/project-one">[Project One Name]</a></h3>
-        <p>[One or two sentences: what it does and the problem it solves.]</p>
-        <p class="meta">[C#, ASP.NET MVC, SQL Server, Azure]</p>
-    </article>
+        <article>
+            <h3><a href="https://github.com/your-username/project-two">[Project Two Name]</a></h3>
+            <p>[One or two sentences: what it does and what you learned or achieved.]</p>
+            <p class="meta">[Technologies used]</p>
+        </article>
 
-    <article>
-        <h3><a href="https://github.com/your-username/project-two">[Project Two Name]</a></h3>
-        <p>[One or two sentences: what it does and what you learned or achieved.]</p>
-        <p class="meta">[Technologies used]</p>
-    </article>
+        <article>
+            <h3>SKU Management System <span class="tag">Work project</span></h3>
+            <p>Built a system that imports business-intelligence Excel reports into a database to track new product SKUs. Added component-matching logic to detect duplicates, reducing unnecessary SKU requests, and created an MVC web app for cross-team verification.</p>
+            <p class="meta">C#, Entity Framework, ASP.NET MVC</p>
+        </article>
 
-    <article>
-        <h3><a href="https://github.com/your-username/my-portfolio">This website</a></h3>
-        <p>A Blazor WebAssembly app hosted on Azure Static Web Apps (free tier) and deployed automatically from GitHub with GitHub Actions.</p>
-        <p class="meta">C#, Blazor WebAssembly, Azure Static Web Apps, GitHub Actions</p>
-    </article>
+        <article>
+            <h3>Automated Firmware Retrieval Tool <span class="tag">Work project</span></h3>
+            <p>Automated BIOS update retrieval by parsing CSV release files, downloading new versions over FTP, and extracting release details. Added logging to keep accurate update records.</p>
+            <p class="meta">C#, File Parsing, FTP</p>
+        </article>
+
+        <article>
+            <h3><a href="https://github.com/LeewoodChan/LeewoodChan.github.io">This website</a></h3>
+            <p>A Blazor WebAssembly app hosted on Azure Static Web Apps (free tier) and deployed automatically from GitHub with GitHub Actions.</p>
+            <p class="meta">C#, Blazor WebAssembly, Azure Static Web Apps, GitHub Actions</p>
+        </article>
+    </div>
 </section>
 
 @* 5. EXPERIENCE: newest first. Copy one <article> block per job. *@
@@ -61,19 +74,15 @@
     <h2>Experience</h2>
 
     <article>
-        <h3>[Job Title], [Company]</h3>
-        <p class="meta">[Mon YYYY] – [Present]</p>
+        <h3>Process & Software Engineer, Alorica</h3>
+        <p class="meta">February 2018 – Present</p>
         <ul>
-            <li>[What you did, with a result: "Reduced report time from 10 minutes to 1 minute."]</li>
-            <li>[Another achievement or responsibility.]</li>
-        </ul>
-    </article>
-
-    <article>
-        <h3>[Previous Job Title], [Company]</h3>
-        <p class="meta">[Mon YYYY] – [Mon YYYY]</p>
-        <ul>
-            <li>[Achievement or responsibility.]</li>
+            <li>Conducted thorough testing on refurbished notebooks, resolved issues, and ensured seamless integration into the production line</li>
+            <li>Maintained and updated testing processes to meet evolving production requirements.</li>
+            <li>Developed custom software tools using C# and batch files to automate production operations.</li>
+            <li>Created a Window Form or an ASP.NET MVC interface to display processed data, improving data accessibility for internal teams.</li>
+            <li>Utilized SQL for both data retrieval and writing logic-driven scripts to support application development and database operations.</li>
+            <li>Kept detailed logs of notebook testing and documented failures for analysis and process improvement.</li>
         </ul>
     </article>
 </section>
@@ -81,11 +90,11 @@
 @* 6. EDUCATION *@
 <section>
     <h2>Education</h2>
-    <p>[Degree or certificate], [School], [Year]</p>
+    <p>Bachelor of Science in Computer Science, Middle Tennessee State University, 2017</p>
 </section>
 
 @* 7. CONTACT *@
 <section>
     <h2>Contact</h2>
-    <p>The best way to reach me is <a href="mailto:you@example.com">you@example.com</a>.</p>
+    <p>The best way to reach me is <a href="mailto:LeewoodChan@Gmail.com">LeewoodChan@Gmail.com</a>.</p>
 </section>
