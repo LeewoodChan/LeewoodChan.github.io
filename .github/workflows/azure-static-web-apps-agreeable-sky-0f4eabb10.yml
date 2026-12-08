@@ -1,1 +1,32 @@
+name: Azure Static Web Apps CI/CD
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    types: [opened, synchronize, reopened, closed]
+    branches:
+      - main
+
+jobs:
+  build_and_deploy_job:
+    if: github.event_name == 'push' || (github.event_name == 'pull_request' && github.event.action != 'closed')
+    runs-on: ubuntu-latest
+    name: Build and Deploy Job
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: true
+          lfs: false
+      - name: Build And Deploy
+        id: builddeploy
+        uses: Azure/static-web-apps-deploy@v1
+        with:
+          azure_static_web_apps_api_token: ${{ 1fe8aac4c2dab8393d41ae25e61d195141fc077fb66c171215120206bfc9c41704-87af9815-9999-4ca3-9c6c-ac6a43a2faec01014240f4eabb10 }}
+          repo_token: ${{ secrets.GITHUB_TOKEN }}
+          action: "upload"
+          app_location: "/" # Folder containing your source code
+          api_location: "" # Leave empty if you have no Azure Functions API
+          output_location: "wwwroot" # Output folder after build (e.g., wwwroot, dist, build, or empty)
 
